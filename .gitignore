@@ -1,0 +1,21 @@
+# Python environments
+.venv/
+venv/
+finn-env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# FINN temporary build files
+finn_build/
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
